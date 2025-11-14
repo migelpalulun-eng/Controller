@@ -7,7 +7,7 @@ use PDOException;
 class Database
 {
     private $host = "localhost";
-    private $dbname = "tabel_admin";
+    private $dbname = "db_api_native";
     private $username = "root";
     private $password = "";
 
